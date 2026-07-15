@@ -76,7 +76,7 @@
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[Library Management System](hhttps://github.com/Awadhesh-Gupta/library-management-system)** | Spring Boot · MySQL · JPA/Hibernate · REST API · Maven | Production-style layered REST back-end (Books, Authors, Orders, Users) with centralized exception handling; CRUD endpoints tested via Postman, structured for Docker/CI-CD |
+| **[Library Management System](https://github.com/Awadhesh-Gupta/library-management-system)** | Spring Boot · MySQL · JPA/Hibernate · REST API · Maven | Production-style layered REST back-end (Books, Authors, Orders, Users) with centralized exception handling; CRUD endpoints tested via Postman, structured for Docker/CI-CD |
 | **[ATM Simulator System](https://github.com/Awadhesh-Gupta/atm-simulator-system)** | Java · Swing · JDBC · MySQL | Full-lifecycle desktop banking app with real-time DB connectivity, authentication, and transaction handling |
 | **[TaskTrack](https://github.com/Awadhesh-Gupta/tasktrack)** | React.js · Vite · JavaScript · HTML/CSS · Local Storage | Responsive task management web app with component-based architecture and React state management; Local Storage persistence for task creation, tracking, and deletion |
 | **[Claud](https://github.com/rohitaryal/claud)** | Java · Networking · File Systems | Self-hosted, LAN-based file storage system — a private "Google Drive" for a local network, enabling file upload, storage, and retrieval without relying on external cloud services |
@@ -85,19 +85,6 @@
 | **[Single-Client Mini FTP Server](https://github.com/Awadhesh-Gupta/single-client-ftp-server)** | C · TCP/IP · Socket Programming | FTP server over raw TCP sockets implementing core commands (USER, LIST, RETR, STOR, PASV) with separate control/data channel design |
 | **[Plant Leaf Disease Classification](https://github.com/binary-beater/elm_leaf_disease_classification)** | Python · Flask · ELM | Lightweight image classifier served via a Flask web app |
 
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Awadhesh-Gupta&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Awadhesh-Gupta&layout=compact&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Awadhesh-Gupta&hide_border=true" height="165" />
-</p>
 
 ---
 
